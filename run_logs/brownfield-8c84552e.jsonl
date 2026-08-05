@@ -1,0 +1,31 @@
+{"ts": 1785863350.8381126, "run_id": "brownfield-8c84552e", "event": "RUN_START", "payload": {"requirement": "Add custom vanity short codes and link expiry to the existing URL shortener service."}}
+{"ts": 1785863350.839644, "run_id": "brownfield-8c84552e", "event": "NODE_START", "payload": {"node": "requirements_analysis", "stage": "requirements"}}
+{"ts": 1785863350.8402393, "run_id": "brownfield-8c84552e", "event": "DECISION", "payload": {"node": "requirements_analysis", "decision": "normalized requirement", "rationale": ["Standard REST semantics assumed (JSON in/out, HTTP status codes for errors)."]}}
+{"ts": 1785863350.8410568, "run_id": "brownfield-8c84552e", "event": "NODE_SUCCESS", "payload": {"node": "requirements_analysis", "attempt": 1, "duration_s": 0.001}}
+{"ts": 1785863350.8902617, "run_id": "brownfield-8c84552e", "event": "NODE_START", "payload": {"node": "codebase_reasoning", "stage": "design"}}
+{"ts": 1785863350.890981, "run_id": "brownfield-8c84552e", "event": "NODE_SUCCESS", "payload": {"node": "codebase_reasoning", "attempt": 1, "duration_s": 0.001}}
+{"ts": 1785863350.9408693, "run_id": "brownfield-8c84552e", "event": "NODE_START", "payload": {"node": "architecture_design", "stage": "design"}}
+{"ts": 1785863350.9416618, "run_id": "brownfield-8c84552e", "event": "NODE_SUCCESS", "payload": {"node": "architecture_design", "attempt": 1, "duration_s": 0.001}}
+{"ts": 1785863350.991379, "run_id": "brownfield-8c84552e", "event": "NODE_START", "payload": {"node": "implementation_api", "stage": "implementation"}}
+{"ts": 1785863350.9921148, "run_id": "brownfield-8c84552e", "event": "NODE_SUCCESS", "payload": {"node": "implementation_api", "attempt": 1, "duration_s": 0.001}}
+{"ts": 1785863350.991826, "run_id": "brownfield-8c84552e", "event": "NODE_START", "payload": {"node": "documentation", "stage": "documentation"}}
+{"ts": 1785863350.9915724, "run_id": "brownfield-8c84552e", "event": "NODE_START", "payload": {"node": "implementation_schema", "stage": "implementation"}}
+{"ts": 1785863350.9938715, "run_id": "brownfield-8c84552e", "event": "POLICY_CHECK_PASSED", "payload": {"node": "implementation_schema"}}
+{"ts": 1785863350.994317, "run_id": "brownfield-8c84552e", "event": "NODE_SUCCESS", "payload": {"node": "implementation_schema", "attempt": 1, "duration_s": 0.003}}
+{"ts": 1785863350.9933543, "run_id": "brownfield-8c84552e", "event": "NODE_SUCCESS", "payload": {"node": "documentation", "attempt": 1, "duration_s": 0.002}}
+{"ts": 1785863351.0423267, "run_id": "brownfield-8c84552e", "event": "NODE_START", "payload": {"node": "test_generation", "stage": "test"}}
+{"ts": 1785863351.0428882, "run_id": "brownfield-8c84552e", "event": "NODE_SUCCESS", "payload": {"node": "test_generation", "attempt": 1, "duration_s": 0.001}}
+{"ts": 1785863351.0929368, "run_id": "brownfield-8c84552e", "event": "NODE_START", "payload": {"node": "security_compliance_gate", "stage": "governance"}}
+{"ts": 1785863351.0935645, "run_id": "brownfield-8c84552e", "event": "POLICY_CHECK_PASSED", "payload": {"node": "security_compliance_gate"}}
+{"ts": 1785863351.0940418, "run_id": "brownfield-8c84552e", "event": "AWAITING_APPROVAL", "payload": {"node": "security_compliance_gate"}}
+{"ts": 1785863351.0954018, "run_id": "brownfield-8c84552e", "event": "APPROVAL_GRANTED", "payload": {"node": "security_compliance_gate"}}
+{"ts": 1785863351.0959506, "run_id": "brownfield-8c84552e", "event": "NODE_SUCCESS", "payload": {"node": "security_compliance_gate", "attempt": 1, "duration_s": 0.003}}
+{"ts": 1785863351.143437, "run_id": "brownfield-8c84552e", "event": "NODE_START", "payload": {"node": "integration_validation", "stage": "validation"}}
+{"ts": 1785863351.1458714, "run_id": "brownfield-8c84552e", "event": "NODE_RETRY", "payload": {"node": "integration_validation", "attempt": 1, "error": "simulated transient integration failure (e.g. flaky test infra) to exercise retry logic", "trace": "Traceback (most recent call last):\n  File \"C:\\Users\\Sai_Dhikshi_Dhiraj\\Downloads\\schwab-agentic-sdlc\\schwab-agentic-sdlc\\orchestrator\\graph.py\", line 147, in _execute_node\n    result = node.executor(ctx)\n  File \"C:\\Users\\Sai_Dhikshi_Dhiraj\\Downloads\\schwab-agentic-sdlc\\schwab-agentic-sdlc\\orchestrator\\sdlc_nodes.py\", line 121, in _integration_validation\n    raise RuntimeError(\"simulated transient integration failure (e.g. flaky test infra) to exercise retry logic\")\nRuntimeError: simulated transient integration failure (e.g. flaky test infra) to exercise retry logic\n"}}
+{"ts": 1785863351.3470592, "run_id": "brownfield-8c84552e", "event": "NODE_SUCCESS", "payload": {"node": "integration_validation", "attempt": 2, "duration_s": 0.204}}
+{"ts": 1785863351.3958104, "run_id": "brownfield-8c84552e", "event": "NODE_START", "payload": {"node": "release_readiness", "stage": "release"}}
+{"ts": 1785863351.3963168, "run_id": "brownfield-8c84552e", "event": "POLICY_CHECK_PASSED", "payload": {"node": "release_readiness"}}
+{"ts": 1785863351.3968868, "run_id": "brownfield-8c84552e", "event": "AWAITING_APPROVAL", "payload": {"node": "release_readiness"}}
+{"ts": 1785863351.3990562, "run_id": "brownfield-8c84552e", "event": "APPROVAL_GRANTED", "payload": {"node": "release_readiness"}}
+{"ts": 1785863351.399674, "run_id": "brownfield-8c84552e", "event": "NODE_SUCCESS", "payload": {"node": "release_readiness", "attempt": 1, "duration_s": 0.004}}
+{"ts": 1785863351.446214, "run_id": "brownfield-8c84552e", "event": "RUN_END", "payload": {"total_nodes": 10, "succeeded": 10, "failed": 0, "rolled_back": 0, "success_rate": 1.0, "retry_frequency": 0.1, "rollback_frequency": 0.0, "mttr_seconds": 0.204, "end_to_end_latency_seconds": 0.608}}
